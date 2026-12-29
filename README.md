@@ -3,8 +3,7 @@
 ## Personal Projects
 
 - ## Machine Learning
-  - ### [Weekly-Restaurant-Food-Sales-Prediction](https://github.com/ymtheo/Weekly-Restaurant-Food
-    Sales-Prediction)
+  - ### [Weekly-Restaurant-Food-Sales-Prediction](https://github.com/ymtheo/Weekly-Restaurant-Food-Sales-Prediction)
   A machine learning project focused on classification model comparison and performance evaluation.
 
 

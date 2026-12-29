@@ -1,4 +1,12 @@
-## Hi there 👋
+# Hi, I'm Theo 👋
+
+## Personal Projects
+
+### [Classification Model Comparison — Machine Learning](https://github.com/ymtheo/classification-model-comparison)
+A machine learning project focused on classification model comparison and performance evaluation.
+
+### [Tic-Tac-Toe Game Bot](https://github.com/ymtheo/tic-tac-toe-bot)
+An interactive web-based Tic-Tac-Toe game with an automated opponent.
 
 <!--
 **ymtheo/ymtheo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
